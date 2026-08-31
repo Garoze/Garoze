@@ -1,44 +1,43 @@
-<h1 align="center">Hi 👋, Welcome to my profile!</h1>
-<br>
+<div align="center">
 
-I am a self-taught programmer with a passion for low-level programming. Recently, I’ve also been exploring web development, as well as language creation and compilers.
+# Hi, I'm Garoze 👋
 
-**Talking about Personal Stuffs:**
-- I’m currently developing [Lunasm](https://github.com/Garoze/Lunasm), an assembler for my custom assembly language and CPU architecture.
-- Ask me about anything, if i don't know the answer we can search together.
+</div>
 
-**Hobbies and Interests:**
-- Linux;
-- Free and Open Source projects;
-- Old games;
-- Emulators and low stuff in general;
-- Blockchain and Bitcoin;
+Platform Engineer building Kubernetes-native infrastructure. I work with controller-runtime informers, gRPC service design, and CRD-backed systems, translating platform primitives into APIs that upstream services consume.
 
-**Languages and Tools:**<br>
-* `Main:`<br><br>
-    ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-    ![CPP](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-    ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-    ![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-* `Web:`<br><br>
-    ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-    ![StyledComponents](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)<br>
-    ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-    ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-    ![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-    ![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-* `Database:`<br><br>
-    ![Postgresql](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-    ![MongoDb](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+**Currently building:**
+- [Muninn](https://github.com/Garoze/Muninn), an open-source Kubernetes-native configuration distribution layer. Watches config sources, maintains a namespace-scoped in-memory view, and delivers it to workloads over gRPC or through admission-time file injection, keeping the domain layer independent of Kubernetes and transport.
 
-<details>
-  <summary>Github Stats</summary>
-<div>
-  <a href="https://github.com/Garoze">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Garoze&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Garoze&layout=compact&langs_count=8&theme=tokyonight"/>
-<div>
-</details>
+**Background:**
+Recent work centers on controller-runtime informers, gRPC APIs with key validation and per-operation metrics, and Go client libraries with layered config loading and caching. Before that, several years of full-stack work across Node.js, TypeScript, React, and PostgreSQL. I also have a long-running interest in compilers, CPU architecture, and low-level systems, which shapes how I think about abstraction boundaries and where a controller's responsibility should end.
+
+**Interests:**
+- Kubernetes internals and operator patterns
+- Compiler construction and interpreter design
+- Linux, low-level tooling, and emulators
+- Free and open-source software
+
+**Stack:**
+
+`Platform:`
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
+[![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://grpc.io/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://helm.sh/)
+
+`Also:`
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://en.wikipedia.org/wiki/C%2B%2B)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 
 ---
-<img src="https://imgur.com/rilHVxA.png"/>
+
+[GitHub](https://github.com/Garoze) · [LinkedIn](https://www.linkedin.com/in/marcelo-garoze)
