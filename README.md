@@ -4,13 +4,18 @@
 
 </div>
 
-Platform Engineer building Kubernetes-native infrastructure. I work with controller-runtime informers, gRPC service design, and CRD-backed systems, translating platform primitives into APIs that upstream services consume.
+Platform Engineer in Brazil (UTC-3), building Kubernetes-native infrastructure in Go. I work with controller-runtime informers, gRPC service design, and CRD-backed systems, translating platform primitives into APIs that upstream services consume.
 
 **Currently building:**
-- [Muninn](https://github.com/Garoze/Muninn), an open-source Kubernetes-native configuration distribution layer. Watches config sources, maintains a namespace-scoped in-memory view, and delivers it to workloads over gRPC or through admission-time file injection, keeping the domain layer independent of Kubernetes and transport.
+- [Muninn](https://github.com/Garoze/Muninn), an open-source Kubernetes-native configuration distribution layer. Watches labeled ConfigMaps, maintains a namespace-scoped in-memory view, and delivers it to workloads over gRPC or through admission-time file injection, keeping the domain layer independent of Kubernetes and transport. Releases publish cosign-signed images with an SBOM and SLSA build provenance, and the trade-offs are written up as [design records](https://github.com/Garoze/Muninn/tree/main/docs/adr).
 
 **Background:**
-Recent work centers on controller-runtime informers, gRPC APIs with key validation and per-operation metrics, and Go client libraries with layered config loading and caching. Before that, several years of full-stack work across Node.js, TypeScript, React, and PostgreSQL. I also have a long-running interest in compilers, CPU architecture, and low-level systems, which shapes how I think about abstraction boundaries and where a controller's responsibility should end.
+Recent work centers on controller-runtime informers, gRPC APIs with key validation and per-operation metrics, and Go client libraries with layered config loading and caching. Before that, 7 years of full-stack work across Node.js, TypeScript, React, and PostgreSQL. I also have a long-running interest in compilers, CPU architecture, and low-level systems, which shapes how I think about abstraction boundaries and where a controller's responsibility should end.
+
+<!-- Remove this line and the closing marker when the first article is live.
+**Writing:**
+- [Article title](https://dev.to/garoze/...) · [Título em português](https://www.tabnews.com.br/garoze/...)
+-->
 
 **Interests:**
 - Kubernetes internals and operator patterns
@@ -27,6 +32,8 @@ Recent work centers on controller-runtime informers, gRPC APIs with key validati
 [![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://grpc.io/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://helm.sh/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://opentelemetry.io/)
 
 `Also:`
 
