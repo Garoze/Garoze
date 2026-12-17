@@ -12,10 +12,8 @@ Platform Engineer in Brazil (UTC-3), building Kubernetes-native infrastructure i
 **Background:**
 Recent work centers on controller-runtime informers, gRPC APIs with key validation and per-operation metrics, and Go client libraries with layered config loading and caching. Before that, 7 years of full-stack work across Node.js, TypeScript, React, and PostgreSQL. I also have a long-running interest in compilers, CPU architecture, and low-level systems, which shapes how I think about abstraction boundaries and where a controller's responsibility should end.
 
-<!-- Remove this line and the closing marker when the first article is live.
 **Writing:**
-- [Article title](https://dev.to/garoze/...) · [Título em português](https://www.tabnews.com.br/garoze/...)
--->
+- [How my admission webhook locked out its own cert issuer](https://dev.to/garoze/how-my-admission-webhook-locked-out-its-own-cert-issuer-413g) · [Versão em português](https://www.tabnews.com.br/Garoze/quando-meu-admission-webhook-impediu-ate-o-cert-manager-de-criar-pods)
 
 **Interests:**
 - Kubernetes internals and operator patterns
